@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>کافه لاکان‌نشین | Lakan Neshin Café</title>
+<meta name="theme-color" content="#120b07">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;800&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+:root{--bg:#120b07;--bg2:#1c110a;--card:#25170e;--gold:#e0a850;--gold2:#f6d38f;--cream:#f5e6cc;--mute:#a89580;--line:#3a2616}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#3a2010,var(--bg));color:var(--cream);font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh;overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 16px;background:rgba(18,11,7,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{font-weight:800;color:var(--gold2);font-size:15px}
+.brand small{display:block;font:600 10px 'Playfair Display',serif;letter-spacing:2px;color:var(--mute)}
+.nb{display:flex;gap:8px;align-items:center}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--cream);padding:8px 12px;border-radius:99px;font-size:12px;text-decoration:none;white-space:nowrap}
+.chip.g{background:linear-gradient(135deg,var(--gold),#b8742a);color:#1a0f08;border:0;font-weight:800}
+.hero{position:relative;text-align:center;padding:44px 16px 70px;overflow:hidden}
+.hero .cupw{width:210px;margin:0 auto;animation:fl 5s ease-in-out infinite;filter:drop-shadow(0 25px 30px #000)}
+@keyframes fl{50%{transform:translateY(-12px)}}
+h1{margin:10px 0 0;font-size:clamp(38px,9vw,66px);font-weight:800;background:linear-gradient(100deg,#b8742a,#f6d38f,#e0a850,#fff0c9,#b8742a);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:-250% 0}}
+.en{direction:ltr;font:800 clamp(16px,4.5vw,26px) 'Playfair Display',serif;letter-spacing:7px;color:var(--cream);margin-top:4px}
+.en span{display:inline-block;opacity:0;animation:up .7s forwards}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.sub{color:var(--mute);margin:14px 0 0;font-size:14px}
+.tbl{display:inline-block;margin-top:14px;padding:6px 16px;border:1px dashed var(--gold);border-radius:99px;color:var(--gold2);font-weight:800}
+.bean{position:absolute;width:12px;height:19px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#7a4a2a,#3b1f10);animation:bf linear infinite;opacity:.7}
+.bean:after{content:"";position:absolute;left:5px;top:2px;width:2px;height:15px;background:#1a0b05;border-radius:2px;transform:rotate(12deg)}
+@keyframes bf{from{transform:translateY(-40px) rotate(0)}to{transform:translateY(520px) rotate(360deg)}}
+.wrap{max-width:980px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:57px;z-index:20;background:rgba(18,11,7,.88);backdrop-filter:blur(12px);padding:10px 0}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.tab{flex:none;background:var(--card);border:1px solid var(--line);color:var(--mute);padding:9px 18px;border-radius:99px;font-weight:500;transition:.25s}
+.tab.on{background:linear-gradient(135deg,var(--gold),#b8742a);color:#1a0f08;border-color:transparent;font-weight:800;transform:scale(1.05)}
+.search{width:100%;margin-top:8px;padding:11px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--cream);font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:16px 0 40px}
+.it{position:relative;background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:24px;padding:14px;text-align:center;opacity:0;transform:translateY(34px) scale(.96);transition:.7s cubic-bezier(.2,.8,.2,1)}
+.it.in{opacity:1;transform:none}
+.it:hover{border-color:var(--gold);box-shadow:0 14px 40px rgba(224,168,80,.15)}
+.it:hover .pic svg{transform:scale(1.08) rotate(-2deg)}
+.pic{height:170px;display:grid;place-items:center;background:radial-gradient(circle at 50% 60%,#3d2312,transparent 70%);border-radius:18px}
+.pic svg{height:100%;transition:.5s;filter:drop-shadow(0 10px 12px #000a)}
+.it h3{margin:10px 0 0;font-size:18px}
+.it .e{direction:ltr;font:600 12px 'Playfair Display',serif;letter-spacing:2px;color:var(--gold)}
+.it p{color:var(--mute);font-size:12.5px;margin:6px 0 10px;min-height:36px}
+.pr{display:flex;align-items:center;justify-content:space-between}
+.pr b{color:var(--gold2);font-size:16px}
+.ad{border:0;background:var(--gold);color:#1a0f08;border-radius:12px;padding:9px 16px;font-weight:800}
+.q{display:flex;align-items:center;gap:10px}
+.q button{width:34px;height:34px;border-radius:10px;border:1px solid var(--gold);background:transparent;color:var(--gold2);font-size:18px}
+.fab{position:fixed;inset:auto 14px calc(14px + env(safe-area-inset-bottom,0px)) 14px;max-width:600px;margin:auto;z-index:40;display:none;justify-content:space-between;border:0;border-radius:18px;padding:15px 20px;background:linear-gradient(135deg,var(--gold),#b8742a);color:#1a0f08;font-weight:800;box-shadow:0 10px 30px #000a}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:60;display:none;align-items:flex-end;justify-content:center}
+.ov.s{display:flex}
+.sh{width:100%;max-width:560px;max-height:92vh;overflow:auto;background:var(--bg2);border:1px solid var(--line);border-radius:28px 28px 0 0;padding:20px;animation:sl .35s}
+@keyframes sl{from{transform:translateY(60px);opacity:0}}
+.rw{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.cc{direction:ltr;text-align:left;background:linear-gradient(135deg,#2a1608,#8a4b1c 70%,#e0a850);border-radius:20px;padding:18px;margin:12px 0;box-shadow:0 12px 30px #0008}
+.cc .n{font:700 21px monospace;letter-spacing:3px;margin:14px 0}
+.cc small{direction:rtl;display:block;opacity:.85}
+.demo{background:#3a2208;color:var(--gold2);border-radius:12px;padding:9px;font-size:12px;text-align:center}
+.mn,.gh{width:100%;margin-top:10px;padding:14px;border-radius:14px;font-weight:800;border:0}
+.mn{background:linear-gradient(135deg,var(--gold),#b8742a);color:#1a0f08}
+.gh{background:transparent;color:var(--cream);border:1px solid var(--line)}
+textarea,input,select{width:100%;margin-top:8px;padding:11px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--cream);font:inherit}
+.ok{text-align:center;padding:14px 0}.ok .b{font-size:64px}
+.code{font:800 26px monospace;letter-spacing:3px;color:var(--gold2);direction:ltr}
+footer{border-top:1px solid var(--line);background:#0d0704;padding:34px 16px 110px;text-align:center}
+footer .ad2{color:var(--mute);line-height:2;font-size:14px}
+.mq{direction:ltr;overflow:hidden;white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:24px -16px 14px;padding:12px 0;background:#150c06}
+.mq span{display:inline-block;padding-left:100%;color:var(--gold2);font-weight:800;animation:mq 18s linear infinite}
+@keyframes mq{to{transform:translateX(-100%)}}
+.st path{animation:st 3s infinite}
+@keyframes st{0%{opacity:0;transform:translateY(10px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-16px)}}
+#qrGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin:20px 0}
+.qc{background:#fff;color:#111;border-radius:18px;padding:16px;text-align:center}
+.qc div.q1{display:grid;place-items:center;margin:8px 0}
+.vw{display:none}.vw.on{display:block}
+@media print{nav,.hero,footer,.noprint{display:none!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="brand">کافه لاکان‌نشین<small>LAKAN NESHIN CAFÉ</small></div>
+  <div class="nb">
+    <a class="chip g" href="https://t.me/Artor_a" target="_blank" rel="noopener">✈️ ارتباط با سازنده</a>
+    <button class="chip" id="cartTop">🛒 <span id="cn">۰</span></button>
+  </div>
+</nav>
+
+<section id="menuView" class="vw on">
+  <header class="hero" id="hero">
+    <div class="cupw" id="heroCup"></div>
+    <h1>کافه لاکان‌نشین</h1>
+    <div class="en" id="en"></div>
+    <p class="sub">قهوه‌ی تازه‌دم، حال‌وهوای رشت ☕ · Freshly brewed, Rasht style</p>
+    <div class="tbl" id="tbl"></div>
+  </header>
+  <div class="wrap">
+    <div class="bar">
+      <div class="tabs" id="tabs"></div>
+      <input class="search" id="sq" placeholder="🔍 جستجو در منو · Search menu">
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="counterView" class="vw wrap">
+  <h2 style="margin-top:24px">🧾 پیشخوان · سفارش‌های امروز</h2>
+  <p style="color:var(--mute);font-size:13px">نمایشی: سفارش‌ها در همین مرورگر ذخیره می‌شوند.</p>
+  <div id="orders"></div>
+  <button class="gh" id="clr">پاک کردن همه</button>
+</section>
+
+<section id="qrView" class="vw wrap">
+  <h2 style="margin-top:24px">📱 QR کد میزها</h2>
+  <button class="mn noprint" onclick="window.print()">🖨️ چاپ</button>
+  <div id="qrGrid"></div>
+</section>
+
+<footer>
+  <h3 style="color:var(--gold2);margin:0 0 6px">کافه لاکان‌نشین · Lakan Neshin Café</h3>
+  <div class="ad2">📍 رشت، لاکان، خیابان نمونه، پلاک ۱۲<br>Rasht, Lakan, Sample St., No. 12<br>📞 ۰۱۳-۳۳۳۳۳۳۳۳ · 🕘 هر روز ۹ صبح تا ۱۲ شب</div>
+  <div class="mq"><span>✦ طراحی و ساخت توسط علیرضا · با عشق به قهوه و کد ☕ ✦ Designed &amp; built by Alireza · Crafted with love for coffee &amp; code ✦</span></div>
+  <a class="chip g" href="https://t.me/Artor_a" target="_blank" rel="noopener">✈️ تلگرام سازنده @Artor_a</a>
+</footer>
+
+<button class="fab" id="fab"><span id="fn"></span><span id="ft"></span></button>
+<div class="ov" id="ov"><div class="sh" id="sh"></div></div>
+
+<script>
+var $=function(i){return document.getElementById(i)},fa=function(n){return Number(n).toLocaleString('fa-IR')};
+var P=new URLSearchParams(location.search),view=P.get('view'),T=P.get('t');
+/* [cat, fa, en, desc, price(k), type, colors, flag] */
+var M=[
+['hot','اسپرسو','Espresso','تک‌شات غلیظ با کِرِمای طلایی',75,'cup',['#2a1409','#c8873f'],0],
+['hot','آمریکانو','Americano','اسپرسو با آب داغ، سبک و خوش‌عطر',85,'cup',['#2a150a','#8a5a30'],0],
+['hot','کاپوچینو','Cappuccino','اسپرسو، شیر و فوم ابریشمی',120,'cup',['#b98355','#f6e8d4'],1],
+['hot','لاته','Latte','نرم و کرمی با لاته‌آرت',125,'cup',['#c99a6b','#f8eddf'],1],
+['hot','موکا','Mocha','قهوه، شکلات تلخ و شیر',140,'cup',['#5a2e1a','#efe0cc'],1],
+['hot','وی ۶۰','V60','دمی دستی، تک‌origin',135,'cup',['#4a2a15','#9a6a3a'],0],
+['cold','آیس لاته','Iced Latte','لاته سرد با یخ‌های درشت',135,'glass',['#f4e8d6','#b07c50','#5b3119'],0],
+['cold','آیس آمریکانو','Iced Americano','تازه، تلخ و خنک',95,'glass',['#2a150a','#3d1f0e'],0],
+['cold','کلد برو','Cold Brew','۱۲ ساعت دم‌آوری سرد',145,'glass',['#1f0f07','#4a2814'],0],
+['cold','فراپه کارامل','Caramel Frappé','قهوه‌ی یخی با خامه و کارامل',155,'glass',['#e3c08f','#f7eadb'],1],
+['cold','شیک شکلات','Chocolate Shake','شکلات بلژیکی و بستنی وانیل',150,'glass',['#6a371f','#8a5033'],1],
+['cake','چیزکیک توت‌فرنگی','Strawberry Cheesecake','با سس توت‌فرنگی تازه',165,'cake',['#c9a26b','#fbefd5','#d62839','#d62839'],0],
+['cake','براونی داغ','Warm Brownie','شکلاتی و پرمغز',150,'cake',['#3a1c0d','#4e2714','#2b130a','#f5e6cc'],0],
+['cake','تیرامیسو','Tiramisu','قهوه، ماسکارپونه و کاکائو',160,'cake',['#e8cfa0','#f6e9d3','#6b3a1d','#4a2410'],0]];
+var CATS=[['all','همه · All'],['hot','گرم · Hot'],['cold','سرد · Cold'],['cake','کیک · Cake']];
+
+function cup(i,c,a,s){return '<svg viewBox="0 0 200 200"><defs><linearGradient id="w'+i+'" x1="0" x2="1"><stop offset="0" stop-color="#d4ccc0"/><stop offset=".4" stop-color="#fff"/><stop offset="1" stop-color="#c9c0b2"/></linearGradient><radialGradient id="f'+i+'"><stop offset="0" stop-color="'+c[1]+'"/><stop offset="1" stop-color="'+c[0]+'"/></radialGradient></defs><ellipse cx="100" cy="176" rx="84" ry="13" fill="#000" opacity=".4"/><ellipse cx="100" cy="170" rx="78" ry="13" fill="url(#w'+i+')"/><path d="M154 104q36 0 30 26t-34 20" fill="none" stroke="url(#w'+i+')" stroke-width="9" stroke-linecap="round"/><path d="M42 92q0 70 58 70t58-70z" fill="url(#w'+i+')"/><ellipse cx="100" cy="92" rx="58" ry="15" fill="#e9e1d5"/><ellipse cx="100" cy="93" rx="51" ry="11.5" fill="url(#f'+i+')"/>'+(a?'<path d="M100 100c-14-7-18-14-12-18 5-3 10 0 12 3 2-3 7-6 12-3 6 4 2 11-12 18z" fill="'+c[0]+'" opacity=".55"/>':'')+'<g class="st" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".5"><path d="M82 70q-8-12 0-22t0-22"/><path d="M102 66q-8-12 0-22t0-22" style="animation-delay:.7s"/><path d="M122 70q-8-12 0-22t0-22" style="animation-delay:1.4s"/></g></svg>'}
+function glass(i,c,cr){var n=c.length,st=c.map(function(x,k){return '<stop offset="'+k/(n-1)+'" stop-color="'+x+'"/>'}).join('');
+return '<svg viewBox="0 0 200 220"><defs><linearGradient id="l'+i+'" x1="0" y1="1" x2="0" y2="0">'+st+'</linearGradient><clipPath id="k'+i+'"><path d="M55 40h90l-9 150q-1 10-11 10H75q-10 0-11-10z"/></clipPath></defs><ellipse cx="100" cy="206" rx="60" ry="8" fill="#000" opacity=".4"/><path d="M55 40h90l-9 150q-1 10-11 10H75q-10 0-11-10z" fill="#ffffff14" stroke="#ffffff55" stroke-width="2"/><g clip-path="url(#k'+i+')"><rect x="40" y="'+(cr?64:78)+'" width="130" height="140" fill="url(#l'+i+')"/><rect x="66" y="92" width="30" height="30" rx="7" transform="rotate(14 81 107)" fill="#fff" opacity=".22" stroke="#fff" stroke-opacity=".45"/><rect x="104" y="112" width="28" height="28" rx="7" transform="rotate(-12 118 126)" fill="#fff" opacity=".2" stroke="#fff" stroke-opacity=".45"/><rect x="78" y="146" width="26" height="26" rx="7" transform="rotate(8 91 159)" fill="#fff" opacity=".18" stroke="#fff" stroke-opacity=".4"/></g>'+(cr?'<path d="M60 66q40-40 80 0q4 10-8 12H68q-12-2-8-12z" fill="#fff4e4"/><path d="M76 58q24-22 48 0" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/><circle cx="100" cy="36" r="7" fill="#b3122b"/>':'')+'<path d="M120 10L104 188" stroke="#e0a850" stroke-width="7" stroke-linecap="round"/><path d="M67 52l7 128" stroke="#fff" stroke-opacity=".28" stroke-width="5" stroke-linecap="round"/></svg>'}
+function cake(i,c){return '<svg viewBox="0 0 200 200"><ellipse cx="100" cy="172" rx="88" ry="14" fill="#000" opacity=".4"/><ellipse cx="100" cy="165" rx="82" ry="13" fill="#efe7da"/><rect x="48" y="134" width="104" height="26" rx="6" fill="'+c[0]+'"/><rect x="48" y="98" width="104" height="38" rx="4" fill="'+c[1]+'"/><rect x="48" y="80" width="104" height="20" rx="9" fill="'+c[2]+'"/><path d="M52 98q11 16 22 0t22 0 22 0 22 0 14 0" fill="'+c[2]+'"/><circle cx="76" cy="72" r="9" fill="'+c[3]+'"/><circle cx="104" cy="70" r="8" fill="'+c[3]+'"/><circle cx="130" cy="74" r="7" fill="'+c[3]+'"/><path d="M56 88h88" stroke="#fff" stroke-opacity=".25" stroke-width="3" stroke-linecap="round"/></svg>'}
+function art(i,m){return m[5]=='cup'?cup(i,m[6],m[7]):m[5]=='glass'?glass(i,m[6],m[7]):cake(i,m[6])}
+
+var cat='all',cart={},step='cart';
+function totals(){var n=0,t=0;for(var k in cart){n+=cart[k];t+=cart[k]*M[k][4]*1000}return[n,t]}
+function render(){
+  $('tabs').innerHTML=CATS.map(function(c){return '<button class="tab'+(c[0]==cat?' on':'')+'" data-c="'+c[0]+'">'+c[1]+'</button>'}).join('');
+  var q=$('sq').value.trim().toLowerCase();
+  $('grid').innerHTML=M.map(function(m,i){
+    if(cat!='all'&&m[0]!=cat)return '';
+    if(q&&(m[1]+m[2]+m[3]).toLowerCase().indexOf(q)<0)return '';
+    var n=cart[i]||0;
+    return '<div class="it"><div class="pic">'+art(i,m)+'</div><h3>'+m[1]+'</h3><div class="e">'+m[2].toUpperCase()+'</div><p>'+m[3]+'</p><div class="pr"><b>'+fa(m[4]*1000)+' تومان</b>'+(n?'<div class="q"><button data-m="'+i+'">−</button><b>'+fa(n)+'</b><button data-p="'+i+'">+</button></div>':'<button class="ad" data-p="'+i+'">افزودن +</button>')+'</div></div>'}).join('')||'<p style="color:var(--mute)">چیزی پیدا نشد 🔎</p>';
+  reveal();bar();
+}
+function reveal(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll('.it').forEach(function(el,i){el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)})}
+function bar(){var s=totals();$('cn').textContent=fa(s[0]);$('fab').style.display=s[0]&&!$('ov').classList.contains('s')?'flex':'none';$('fn').textContent='🛒 مشاهده سبد ('+fa(s[0])+')';$('ft').textContent=fa(s[1])+' تومان'}
+function open_(){step='cart';sheet();$('ov').classList.add('s');bar()}
+function close_(){$('ov').classList.remove('s');bar()}
+function sheet(){
+  var s=totals(),h='';
+  if(!s[0]&&step!='done'){h='<h2>🛒 سبد خالی است</h2><p style="color:var(--mute)">از منو چیزی انتخاب کن ☕</p><button class="gh" data-x>بستن</button>'}
+  else if(step=='cart'){
+    h='<h2>🧾 سفارش '+(T?'میز '+fa(T):'(بدون میز)')+'</h2>'+Object.keys(cart).map(function(k){var m=M[k];return '<div class="rw"><span>'+m[1]+' × '+fa(cart[k])+'</span><b>'+fa(m[4]*1000*cart[k])+'</b></div>'}).join('')+'<div class="rw"><b>جمع کل</b><b style="color:var(--gold2)">'+fa(s[1])+' تومان</b></div><textarea id="note" rows="2" placeholder="توضیحات سفارش (مثلاً کم‌شکر)"></textarea><button class="mn" data-s="pay">ادامه و پرداخت</button><button class="gh" data-x>ادامه انتخاب</button>'}
+  else if(step=='pay'){
+    h='<h2>💳 پرداخت کارت به کارت</h2><div class="demo">⚠️ نمایشی: شماره کارت زیر الکی است و پرداخت واقعی انجام نمی‌شود</div><div class="cc"><small>کارت نمایشی · DEMO</small><div class="n" id="cnum">6037 1234 5678 9012</div><div>Lakan Neshin Café</div></div><div class="rw"><span>مبلغ قابل پرداخت</span><b style="color:var(--gold2)">'+fa(s[1])+' تومان</b></div><button class="gh" id="cp">📋 کپی شماره کارت</button><button class="mn" data-s="done">پرداخت کردم ✅</button><button class="gh" data-s="cart">بازگشت</button>'}
+  else{h='<div class="ok"><div class="b">✅</div><h2>سفارش ثبت شد!</h2><p>کد پیگیری</p><div class="code">'+window._code+'</div><p style="color:var(--mute)">'+(T?'سفارش به میز '+fa(T)+' ارسال شد. ':'')+'نوش جان ☕</p><button class="mn" data-x>بازگشت به منو</button></div>'}
+  $('sh').innerHTML=h;
+}
+function place(){
+  var s=totals(),code='LK-'+(1000+Math.floor(Math.random()*9000)),it=Object.keys(cart).map(function(k){return M[k][1]+' × '+cart[k]}),nt=$('note')?$('note').value:'';
+  try{var o=JSON.parse(localStorage.getItem('lk_orders')||'[]');o.unshift({code:code,table:T||'—',items:it,total:s[1],t:new Date().toLocaleTimeString('fa-IR'),done:0});localStorage.setItem('lk_orders',JSON.stringify(o))}catch(e){}
+  window._code=code;cart={};render();
+}
+document.addEventListener('click',function(e){
+  var t=e.target.closest('button,.ov'),d=function(a){return t&&t.getAttribute(a)};if(!t)return;
+  if(d('data-c')){cat=d('data-c');render()}
+  if(d('data-p')!==null&&t.hasAttribute('data-p')){var k=d('data-p');cart[k]=(cart[k]||0)+1;render()}
+  if(t.hasAttribute('data-m')){var k2=d('data-m');cart[k2]--;if(!cart[k2])delete cart[k2];render()}
+  if(t.id=='fab'||t.id=='cartTop')open_();
+  if(t.hasAttribute('data-x')||t.id=='ov'&&e.target.id=='ov')close_();
+  if(t.hasAttribute('data-s')){var s=d('data-s');if(s=='done')place();step=s;sheet()}
+  if(t.id=='cp'){try{navigator.clipboard.writeText('6037123456789012')}catch(x){}t.textContent='✔ کپی شد'}
+});
+$('sq').oninput=render;
+
+/* hero */
+$('heroCup').innerHTML=cup('h',['#4a2a15','#f6e8d4'],1);
+$('en').innerHTML='LAKAN NESHIN CAFÉ'.split('').map(function(c,i){return '<span style="animation-delay:'+i*.07+'s">'+(c==' '?'&nbsp;':c)+'</span>'}).join('');
+for(var b=0;b<16;b++){var s=document.createElement('i');s.className='bean';s.style.cssText='left:'+Math.random()*96+'%;top:-30px;animation-duration:'+(7+Math.random()*9)+'s;animation-delay:-'+Math.random()*12+'s;transform:scale('+(.7+Math.random()*.8)+')';$('hero').appendChild(s)}
+$('tbl').textContent=T?'🪑 میز '+fa(T):'🛍️ سفارش بدون میز';
+
+/* views */
+function show(id){document.querySelectorAll('.vw').forEach(function(x){x.classList.remove('on')});$(id).classList.add('on')}
+function counter(){var o=[];try{o=JSON.parse(localStorage.getItem('lk_orders')||'[]')}catch(e){}
+  $('orders').innerHTML=o.map(function(r,i){return '<div class="it in" style="opacity:1;transform:none;text-align:right;margin:10px 0"><b>'+r.code+'</b> · میز '+r.table+' · '+r.t+'<br>'+r.items.join('، ')+'<br><b style="color:var(--gold2)">'+fa(r.total)+' تومان</b> <button class="ad" data-d="'+i+'" style="float:left">'+(r.done?'✔ انجام شد':'آماده شد')+'</button></div>'}).join('')||'<p style="color:var(--mute)">هنوز سفارشی نیست.</p>'}
+if(view=='counter'){show('counterView');counter();setInterval(counter,3000);
+  $('orders').onclick=function(e){var i=e.target.getAttribute('data-d');if(i===null)return;var o=JSON.parse(localStorage.getItem('lk_orders')||'[]');o[i].done=1;localStorage.setItem('lk_orders',JSON.stringify(o));counter()};
+  $('clr').onclick=function(){localStorage.removeItem('lk_orders');counter()}}
+else if(view=='qr'){show('qrView');var base=location.href.split('?')[0].split('#')[0];
+  for(var n=1;n<=12;n++){var c=document.createElement('div');c.className='qc';c.innerHTML='<b>کافه لاکان‌نشین</b><div class="q1"></div><b>میز '+fa(n)+'</b><br><small>اسکن کنید و منو را ببینید</small>';$('qrGrid').appendChild(c);try{new QRCode(c.querySelector('.q1'),{text:base+'?t='+n,width:150,height:150})}catch(e){}}}
+else render();
+</script>
+</body>
+</html>
